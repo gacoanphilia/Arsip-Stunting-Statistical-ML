@@ -1,8 +1,7 @@
-9dd89ca0272cc6d444beb89c4a1ba8f4  1_notebook/A_Notebook_Utama_sudah_run.ipynb
-05d48181a47bde7a1fe8292bc4fe7065  1_notebook/B_Analisis_Tambahan_tanpa_output.ipynb
+5d28ebcf1da3aa6c6249f239885b3fd0  1_notebook/A_Notebook_Utama_v3_sudah_run.ipynb
+84c956df8347e42e0c6aa8549f520510  1_notebook/B_Analisis_Tambahan_v2_sudah_run.ipynb
 e62a123f9fc2f5d3b281074dee8fac9d  1_notebook/C_Konsistensi_sudah_run.ipynb
-2304d21d627697f97a8edeac22bc2514  1_notebook/C_Konsistensi_versi_terkunci.ipynb
-46a5b55ed58c3f3b4a87c07db8d7a832  1_notebook/EDA_Stunting_2023_tanpa_output.ipynb
+90e06593cb70beb6fb04536aeabe9b3a  1_notebook/EDA_Stunting_v2_sudah_run.ipynb
 b24f0b745e82dab66d7342e99aa1e49b  2_data_final/kabkota_dikeluarkan_tanpa_Y.csv
 e8dfd8fb23ea6b6b9b072b144bb9cb1d  2_data_final/kamus_data_final_2023.csv
 1914894fd8b0151f3fb211b42ae74841  2_data_final/kamus_data_gabungan_2022_2023_2024.csv
@@ -13,10 +12,12 @@ e8dfd8fb23ea6b6b9b072b144bb9cb1d  2_data_final/kamus_data_final_2023.csv
 4cf1c3441f85ae235c832a8ad1bfb102  2_data_final/stunting_kabkota_sae_2024_terpisah.csv
 cefa73bccc44e60cdb7aa683a6f22404  3_dokumen/Kesimpulan.md
 cecfbe8f5309bb5f38efcaa2a6a9ed3a  3_dokumen/Validasi_dan_kebocoran_model_stunting.md
-8295f087b2bb6fcf4a0d95e2e8ac43c9  3_dokumen/asal-dataset-2022-2023-2024.md
-7450f3d27a46fbd27119756a807dc549  3_dokumen/hasil-notebook-c.md
+d19f5ff25ef7a09df2b31e7565d1e785  3_dokumen/asal-dataset-2022-2023-2024.md
+d23dc1f9a9ee19d635ce30dad3b57d24  3_dokumen/hasil-notebook-c.md
 d4eed0888418dd64c979f1a59a1cfa70  3_dokumen/protokol-konsistensi-positive-deviance.md
-3b018bcf820d00da2395f473361f720a  3_dokumen/ringkasan-hasil-notebook.md
+de9846b8e438178e97666d28239b9ef8  3_dokumen/protokol-uji-ulang-2022.md
+1d99e7a44c98eb4e3a8cb4f267c74aec  3_dokumen/rangkuman-untuk-dosen-dan-kelompok.md
+b6017407e7a2e86d506add3680c0bdab  3_dokumen/ringkasan-hasil-final.md
 71732b4b1f06e74c0b60414d5c8add26  4_data_mentah/BPS_2022/6.2.1__Persentase_rumah_tangga_yang_memiliki_akses_terhadap_sanitasi_layak_menurut_kabupaten_kota__2022.csv
 30655b5170f671cb1b5852534a92ec48  4_data_mentah/BPS_2022/Metode_Baru_Pengeluaran_per_Kapita_Disesuaikan__2022.csv
 4b2c558dd1a435eb76ec8cd052ebeccb  4_data_mentah/BPS_2022/Metode_Baru_Rata-rata_Lama_Sekolah__2022.csv
@@ -49,4 +50,8 @@ db7a59cf76c7c3013b2112acd3051776  5_skrip/gabung.py
 b1757e10dd38917f0eb29e97d8317042  5_skrip/kamus_sumber.py
 b64531adc3204bc6d8217601813ada1b  5_skrip/paket.py
 94f17f96c5ecae70980b5ad89a144799  5_skrip/parse24.py
-1bfc51c8c0627b60d660d9c49a827969  README.md
+318e21854eeee33837cacb0f35e627c4  6_riwayat_chat/LOG-awal-project-baru.md
+d51db925366afe46f1989693a8996b7b  6_riwayat_chat/instruksi-project-baru.md
+450f65e57768b7a0f4dc98e89507177b  6_riwayat_chat/rekap-semua-chat.md
+359df117ff3b47d9fb672158991340b7  6_riwayat_chat/struktur-github-dari-gambar.md
+611ba60b1b2b519f525de3642b239f70  README.md

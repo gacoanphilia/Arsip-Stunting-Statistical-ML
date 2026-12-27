@@ -4,6 +4,8 @@ Dijalankan kelompok di Kaggle, 28 Desember 2026. Kode sama dengan versi yang dik
 
 **Keputusan menurut protokol: Plan B ("Validasi dan Kebocoran").** p permutasi = 0,1174, tidak lolos batas 0,05. Positive deviance menjadi analisis tambahan.
 
+**Keputusan pengguna (28 Desember 2026):** judul lama (positive deviance) dilepas. Judul baru belum ditetapkan.
+
 | Analisis | n | Tanda 2022 | Tanda 2023 | Konsisten | Harapan kebetulan | p |
 |---|---|---|---|---|---|---|
 | **Utama, 34 provinsi** | 477 | 27 | 26 | 4 | 1,98 | **0,1174** |
